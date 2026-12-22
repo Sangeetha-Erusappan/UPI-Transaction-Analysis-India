@@ -111,4 +111,4 @@ Sangeetha
 
 💳 Turning UPI Transaction Data into Meaningful Business Insights!
 
-:::
+⭐ This project is developed as part of my Data Analytics portfolio to demonstrate practical skills in Excel, MySQL and Power BI.
