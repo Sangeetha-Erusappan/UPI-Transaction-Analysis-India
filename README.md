@@ -1,4 +1,4 @@
-:::writing{variant="document" id="73821"}
+
 # 💳 UPI Transaction Intelligence
 
 ### Digital Payment Trends & Transaction Analysis in India
