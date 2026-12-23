@@ -38,7 +38,6 @@ UPI has become a popular payment method in India. I chose this project to unders
 | 📊 Microsoft Excel | Data inspection, analysis and dashboards |
 | 📈 Power BI | Interactive dashboard development |
 | 📐 DAX | KPI calculations and measures |
-| 🗃️ SQL | Data exploration and business analysis |
 
 ## 📂 Dataset Overview
 
