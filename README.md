@@ -1,4 +1,3 @@
-:::writing{variant="document" id="84621"}
 # 💳 UPI Transaction Intelligence
 ### An Exploratory Data Analysis of Digital Payments in India – 2024
 
@@ -236,4 +235,4 @@ Interested in SQL, Excel, Power BI and transforming data into actionable busines
 ⭐ **Thank you for exploring my project!**
 
 *Turning UPI Transaction Data into Meaningful Business Insights.*
-:::
+
