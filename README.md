@@ -93,7 +93,7 @@ Microsoft Excel was used for data analysis, creating PivotTables, charts and KPI
 
 ### Excel Workbook
 
-📥 **[Download the Excel Analysis and Dashboard](02_Excel/UPI_Transactions_cleaned_Excel_Final.xlsx)**
+📥 **[Download the Excel Analysis and Dashboard](Excel/UPI_Transactions_cleaned_Excel_Final.xlsx)**
 
 *Open the workbook using Microsoft Excel to explore the dashboards, charts and analysis.*
 
