@@ -1,3 +1,6 @@
+--UPI transaction Analysis Project
+-- SQL Queries for data cleaning and analysis
+
 CREATE DATABASE upi_analysis;
 USE upi_analysis;
 SHOW DATABASES;
