@@ -1,3 +1,4 @@
+:::writing{variant="document" id="84621"}
 # 💳 UPI Transaction Intelligence
 ### An Exploratory Data Analysis of Digital Payments in India – 2024
 
@@ -11,9 +12,13 @@
 
 UPI Transaction Intelligence is an end-to-end data analytics project focused on analysing digital payment transactions in India.
 
-The project explores transaction trends, payment behaviour, transaction success rates, bank performance and regional transaction patterns using SQL and Power BI.
+The project explores transaction trends, payment behaviour, transaction success rates, bank performance and regional transaction patterns using MySQL, Advanced Excel and Power BI.
 
 The objective is to transform raw transaction data into meaningful insights that help understand digital payment activity and performance.
+
+## 🎯 Why This Project?
+
+UPI has become a popular payment method in India. I chose this project to understand digital payment trends and analyse transaction performance across different banks, payment types and states.
 
 ## 🎯 Project Objectives
 
@@ -31,8 +36,8 @@ The objective is to transform raw transaction data into meaningful insights that
 | Technology | Purpose |
 |---|---|
 | 🐬 MySQL | Data cleaning, querying and analysis |
-| 📊 Microsoft Excel | Data inspection and preparation |
-| 📈 Power BI | Dashboard development and visualisation |
+| 📊 Microsoft Excel | Data inspection, analysis and dashboards |
+| 📈 Power BI | Interactive dashboard development |
 | 📐 DAX | KPI calculations and measures |
 | 🗃️ SQL | Data exploration and business analysis |
 
@@ -68,9 +73,34 @@ The following cleaning activities were performed using SQL:
 - Created a separate cleaned table for analysis.
 - Validated the cleaned dataset containing 9,251 records.
 
-## 📊 Power BI Dashboard
+## 📊 Excel Analysis & Dashboard
 
-The interactive dashboard presents key transaction metrics and business performance indicators.
+Microsoft Excel was used for data analysis, creating PivotTables, charts and KPI summaries.
+
+### Excel Dashboard Features
+
+- Transaction overview with key performance indicators.
+- Monthly transaction trend analysis.
+- Transaction status and transaction type analysis.
+- State-wise transaction analysis.
+- Bank-wise transaction volume and performance.
+- Device-wise transaction analysis.
+- Weekday and weekend transaction comparison.
+- Separate dashboards for transaction insights and bank performance.
+
+### Excel Dashboard Screenshots
+
+![Excel Home Page](Screenshots/Excel_Home.png)
+
+### Excel Workbook
+
+📥 **[Download the Excel Analysis and Dashboard](02_Excel/UPI_Transaction_Analysis_Excel_Final.xlsx)**
+
+*Open the workbook using Microsoft Excel to explore the dashboards, charts and analysis.*
+
+## 📈 Power BI Dashboard
+
+Power BI was used to create a visual dashboard to understand overall UPI transaction performance.
 
 ### Dashboard Preview
 
@@ -84,11 +114,10 @@ The interactive dashboard presents key transaction metrics and business performa
 - Transaction type comparison.
 - State-wise transaction analysis.
 - Bank-wise transaction volume.
-- Interactive slicers for filtering transaction data.
 
 ### View the Dashboard
 
-📥 **[Click here to view or download the Power BI Dashboard (.pbix)](04_PowerBI/UPI_Transaction_Analysis.pbix)**
+📥 **[Click here to view or download the Power BI Dashboard (.pbix)](PowerBI/upi_transaction_analysis.pbix)**
 
 *Open the downloaded PBIX file using Power BI Desktop to explore the report.*
 
@@ -121,19 +150,29 @@ The interactive dashboard presents key transaction metrics and business performa
 
 ```text
 Raw Transaction Dataset
-          ↓
+         ↓
 Data Inspection & Preparation
-          ↓
+         ↓
 MySQL Data Cleaning
-          ↓
+         ↓
 SQL-Based Exploratory Analysis
-          ↓
-KPI & Business Metric Calculation
-          ↓
+         ↓
+Excel Analysis & PivotTables
+         ↓
+Excel Dashboard Development
+         ↓
 Power BI Dashboard Development
-          ↓
+         ↓
 Business Insights & Reporting
 ```
+
+## 📋 Project Requirements
+
+- UPI transaction dataset for 2024.
+- MySQL for database management and SQL analysis.
+- Microsoft Excel for data analysis and reporting.
+- Power BI for dashboard development.
+- Knowledge of data cleaning, data visualisation and analytical techniques.
 
 ## 📁 Repository Structure
 
@@ -145,6 +184,7 @@ UPI-Transaction-Analysis-India/
 │   └── Clean_Data/
 │
 ├── 02_Excel/
+│   └── UPI_Transaction_Analysis_Excel_Final.xlsx
 │
 ├── 03_MySQL/
 │   └── upi_transaction_analysis.sql
@@ -155,7 +195,7 @@ UPI-Transaction-Analysis-India/
 ├── 05_Documentation/
 │
 ├── 06_Screenshots/
-│   └── Dashboard Screenshot
+│   └── Dashboard Screenshots
 │
 └── README.md
 ```
@@ -165,19 +205,21 @@ UPI-Transaction-Analysis-India/
 - SQL querying and data analysis
 - Data cleaning and validation
 - Aggregate functions and grouping
+- Excel PivotTables and charts
 - Business KPI development
 - DAX measures
 - Power BI dashboard development
 - Data visualisation and interpretation
 - Analytical and problem-solving skills
 
-## 🚀 Future Enhancements
+## 🚀 Future Scope
 
-- Develop additional dashboard pages.
+- Work with larger real-world transaction datasets.
 - Perform deeper transaction failure analysis.
-- Explore advanced fraud pattern analysis.
+- Explore unusual transaction and fraud-flag patterns.
 - Add more datasets for comparative analysis.
-- Enhance reporting with additional business KPIs.
+- Develop additional dashboard pages.
+- Enhance reporting with more business KPIs.
 
 ## 👩‍💻 About the Author
 
@@ -194,3 +236,4 @@ Interested in SQL, Excel, Power BI and transforming data into actionable busines
 ⭐ **Thank you for exploring my project!**
 
 *Turning UPI Transaction Data into Meaningful Business Insights.*
+:::
